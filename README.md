@@ -5,6 +5,7 @@
 ![Mechanical Design](https://img.shields.io/badge/Mechanical_Design-V6-orange)
 ![Status](https://img.shields.io/badge/Status-Working-success)
 ![Mechanical License](https://img.shields.io/badge/Mechanical_License-CC_BY_4.0-green)
+![Elevator Front View](Elevator_Front_View.jpeg)
 
 [English](#english) | [Türkçe](#türkçe)
 
@@ -111,7 +112,7 @@ A durable cord was used for lifting, and its attachment points were repositioned
 
 ### Mechanical and Electronic Assembly
 
-![Internal Assembly](Elevator_Internal_Assembly.webp)
+![Internal Assembly](Elevator_Internal_Assembly.jpeg)
 
 ### Operating Principle
 
